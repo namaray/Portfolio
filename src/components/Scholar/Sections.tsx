@@ -2,7 +2,6 @@ import Image from 'next/image'
 import {
   awards,
   featuredProjects,
-  interests,
   methods,
   moreProjects,
   news,
@@ -53,13 +52,6 @@ export function Overview() {
         research multimodal learning, computer vision and code transformers. I am seeking a lecturer position, to bring
         this research into teaching.
       </p>
-      <ul className="flex flex-wrap gap-2 mt-5" aria-label="Research interests">
-        {interests.map((i) => (
-          <li key={i} className="text-[13px] bg-sc-chip text-sc-ink rounded-full px-3 py-1">
-            {i}
-          </li>
-        ))}
-      </ul>
 
     </section>
   )

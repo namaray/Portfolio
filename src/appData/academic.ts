@@ -15,14 +15,6 @@ export const profile = {
   ],
 }
 
-export const interests = [
-  'Human-computer interaction',
-  'Accessibility',
-  'Computer vision',
-  'Multimodal learning',
-  'Code transformers',
-]
-
 export const methods = [
   { area: 'Research methods', items: 'Focus groups, usability testing, thematic analysis, ablations, Wilcoxon and FDR, Qualtrics, Taguette' },
   { area: 'Machine learning', items: 'PyTorch, Transformers, scikit-learn, CLIP and SigLIP, vision-language models, CodeBERT and UniXcoder, quantized LLMs' },
@@ -33,7 +25,6 @@ export const methods = [
 
 export const news = [
   { when: 'Nov 2026', text: 'Graduated with a B.Sc. in Computer Science and Engineering from United International University, CGPA 3.93/4.00.' },
-  { when: 'Nov 2026', text: 'Built Eta Ki Scam?, a Bangla and English scam checker, solo for the Ostad Presents YUNet AIgnite Buildathon 2026.' },
   { when: 'Oct 2026', text: 'Presented the linguistic uncanny valley study at Encountering the Human(ities): Anxiety, Storytelling, Futurity, North South University.' },
   { when: 'Oct 2026', text: 'Completed my undergraduate thesis, ARGUS: AI-powered smart glasses for the visually impaired.' },
   { when: 'Fall 2025', text: 'ARGUS placed 1st runner-up at the UIU CSE FYDP project show.' },
