@@ -22,11 +22,16 @@ export default function ProfileCard() {
           </div>
         </div>
 
+        <p className="mt-4 text-[14.5px] leading-relaxed">{profile.about}</p>
+
         <dl className="mt-5 border-t border-sc-line text-sm">
           {profile.facts.map((f) => (
-            <div key={f.label} className="flex justify-between py-2 border-b border-sc-line">
+            <div key={f.label} className="flex justify-between gap-4 py-2 border-b border-sc-line">
               <dt className="text-sc-soft">{f.label}</dt>
-              <dd>{f.value}</dd>
+              <dd className="text-right">
+                {f.value}
+                {f.detail && <span className="block text-sc-soft">{f.detail}</span>}
+              </dd>
             </div>
           ))}
         </dl>

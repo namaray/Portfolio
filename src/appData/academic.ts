@@ -8,11 +8,12 @@ export const profile = {
   email: 'namare.shakib@gmail.com',
   github: 'https://github.com/namaray',
   linkedin: 'https://www.linkedin.com/in/namare-shakib/',
+  about:
+    'I build assistive technology for blind and low-vision people, and research computer vision, multimodal learning and code transformers.',
   facts: [
-    { label: 'Degree', value: 'B.Sc. CSE, UIU' },
-    { label: 'CGPA', value: '3.93 / 4.00' },
+    { label: 'Degree', value: 'B.Sc. CSE, UIU', detail: 'CGPA 3.93 / 4.00' },
     { label: 'Research', value: '7 papers in progress' }, // keep in step with research below
-  ],
+  ] as { label: string; value: string; detail?: string }[],
 }
 
 export const methods = [
