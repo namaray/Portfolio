@@ -15,19 +15,10 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000 npm run dev
 
 `NEXT_PUBLIC_SITE_URL` is required: it sets the canonical URL, sitemap and robots.txt.
 
-For the résumé chatbot, put a Groq key in `.env.local` (and in the Vercel project's environment variables for Production and Preview):
-
-```bash
-GROQ_API_KEY=...
-# optional, defaults to openai/gpt-oss-120b
-GROQ_CHAT_MODEL=...
-```
-
 ## Where things live
 
 | Path | What |
 | --- | --- |
 | `src/app/page.tsx` | Home page |
-| `src/components/` | Page sections |
-| `src/app/api/chat/route.ts`, `src/lib/chatbot.ts` | Résumé chatbot: the model answers freely, and code shows an answer only if it is made of the facts' own words and numbers |
-| `content/chatbot/facts.md` | Everything the chatbot knows, one fact per bullet |
+| `src/appData/academic.ts` | All the home page's content, taken from the CV |
+| `src/components/Scholar/` | Profile card, section tabs and page sections |

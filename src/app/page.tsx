@@ -1,22 +1,27 @@
-import NotebookShell from '@/components/Notebook/NotebookShell';
-import HeroSection from '@/components/HeroSection';
-import AboutSection from '@/components/AboutSection';
-import ExperienceSection from '@/components/ExperienceSection';
-import ProjectsSection from '@/components/ProjectsSection';
-import AchievementsSection from '@/components/AchievementsSection';
-import SkillsSection from '@/components/SkillsSection';
-import Footer from '@/components/Footer';
+import ProfileCard from '@/components/Scholar/ProfileCard'
+import SectionTabs from '@/components/Scholar/SectionTabs'
+import { Awards, Contact, Experience, News, Overview, Projects, Research } from '@/components/Scholar/Sections'
+import { profile } from '@/appData/academic'
 
 export default function Home() {
   return (
-    <NotebookShell>
-      <HeroSection />
-      <AboutSection />
-      <ProjectsSection />
-      <SkillsSection />
-      <ExperienceSection />
-      <AchievementsSection />
-      <Footer />
-    </NotebookShell>
-  );
+    <div className="bg-sc-bg text-sc-ink min-h-screen">
+      <div className="mx-auto max-w-[1160px] px-5 md:px-7 py-6 md:py-10 grid lg:grid-cols-[300px_minmax(0,1fr)] gap-8 lg:gap-12">
+        <ProfileCard />
+        <main>
+          <SectionTabs />
+          <Overview />
+          <Projects />
+          <Research />
+          <Experience />
+          <Awards />
+          <News />
+          <Contact />
+          <footer className="mt-14 pt-6 border-t border-sc-line text-xs text-sc-soft">
+            © {new Date().getFullYear()} {profile.name}
+          </footer>
+        </main>
+      </div>
+    </div>
+  )
 }
