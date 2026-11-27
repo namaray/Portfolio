@@ -68,7 +68,7 @@ export default function SectionTabs() {
               }}
               aria-current={active === s.id ? 'true' : undefined}
               className={`block whitespace-nowrap pt-4 pb-3 border-b-2 transition-colors ${
-                active === s.id ? 'text-sc-ox border-sc-ox' : 'text-sc-soft border-transparent hover:text-sc-ink'
+                active === s.id ? 'text-sc-accent border-sc-accent' : 'text-sc-soft border-transparent hover:text-sc-ink'
               }`}
             >
               {s.label}

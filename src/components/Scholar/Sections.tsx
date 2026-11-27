@@ -15,7 +15,7 @@ import {
 function SectionHeading({ id, title, note }: { id: string; title: string; note?: string }) {
   return (
     <div className="mt-16 mb-6">
-      <span aria-hidden className="block w-10 h-1 rounded-full bg-sc-ox mb-3" />
+      <span aria-hidden className="block w-10 h-1 rounded-full bg-sc-accent mb-3" />
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h2 id={`${id}-heading`} className="font-garamond text-[32px] md:text-[38px] leading-tight font-semibold">
           {title}
@@ -32,7 +32,7 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
     <a
       href={href}
       {...(external && { target: '_blank', rel: 'noopener noreferrer' })}
-      className="text-sc-ox underline decoration-sc-ox/30 underline-offset-4 hover:decoration-sc-ox"
+      className="text-sc-accent underline decoration-sc-accent/30 underline-offset-4 hover:decoration-sc-accent"
     >
       {children}
     </a>
@@ -44,7 +44,7 @@ export function Overview() {
     <section id="overview" aria-labelledby="overview-heading" className="scroll-mt-16">
       <h2 id="overview-heading" className="sr-only">Overview</h2>
       <p className="font-garamond text-[27px] md:text-[30px] leading-[1.3] font-medium mt-9">
-        I design <em className="text-sc-ox">assistive technology</em> with the people who use it, and research how AI
+        I design <em className="text-sc-accent">assistive technology</em> with the people who use it, and research how AI
         systems see, read and edit the world.
       </p>
       <p className="text-sc-soft mt-4 max-w-[46rem]">
@@ -70,7 +70,7 @@ function StatusTag({ status }: { status: Paper['status'] }) {
   return (
     <span
       className={`inline-block align-[3px] ml-2 text-[11.5px] font-semibold rounded px-2 py-0.5 whitespace-nowrap ${
-        review ? 'bg-sc-ox-tint text-sc-ox' : 'bg-sc-chip text-sc-soft'
+        review ? 'bg-sc-accent-tint text-sc-accent' : 'bg-sc-chip text-sc-soft'
       }`}
     >
       {status}
@@ -100,7 +100,7 @@ export function Research() {
               </p>
               <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[13.5px] text-sc-soft mt-2">
                 {p.supervision && <span>{p.supervision}</span>}
-                <span className="text-sc-ox">{p.area}</span>
+                <span className="text-sc-accent">{p.area}</span>
                 {p.links?.map((l) => (
                   <ExternalLink key={l.href} href={l.href}>
                     {l.label}
@@ -135,7 +135,7 @@ export function Projects() {
               </div>
             )}
             <div className="px-4 py-3.5">
-              <p className="text-xs font-semibold tracking-wide text-sc-ox">{p.kind}</p>
+              <p className="text-xs font-semibold tracking-wide text-sc-accent">{p.kind}</p>
               <h3 className="font-garamond text-[19px] font-semibold leading-snug">{p.title}</h3>
               <p className="text-[14px] text-sc-soft mt-1">{p.text}</p>
               {p.links && (
@@ -183,7 +183,7 @@ export function Experience() {
         {timeline.map((t) => (
           <li key={t.title} className="grid sm:grid-cols-[140px_1fr] gap-1 sm:gap-5 py-4 border-b border-sc-line">
             <div>
-              <p className="text-sm font-semibold text-sc-ox">{t.when}</p>
+              <p className="text-sm font-semibold text-sc-accent">{t.when}</p>
               <p className="text-xs text-sc-soft">{t.kind}</p>
             </div>
             <div>
@@ -231,7 +231,7 @@ export function News() {
       <ul className="divide-y divide-sc-line border-y border-sc-line">
         {news.map((n) => (
           <li key={n.text} className="grid sm:grid-cols-[96px_1fr] gap-1 sm:gap-4 py-3 text-[15px]">
-            <time className="text-sc-ox font-semibold text-sm sm:text-[15px]">{n.when}</time>
+            <time className="text-sc-accent font-semibold text-sm sm:text-[15px]">{n.when}</time>
             <span>{n.text}</span>
           </li>
         ))}
@@ -251,14 +251,14 @@ export function Contact() {
         <div className="flex flex-wrap items-center gap-3 mt-5">
           <a
             href={`mailto:${profile.email}`}
-            className="bg-sc-ox hover:bg-sc-ox-dark text-white rounded-md px-4 py-2.5 text-sm font-semibold transition-colors"
+            className="bg-sc-accent hover:bg-sc-accent-dark text-white rounded-md px-4 py-2.5 text-sm font-semibold transition-colors"
           >
             {profile.email}
           </a>
           <a
             href={profile.cv}
             download
-            className="border border-sc-ox text-sc-ox rounded-md px-4 py-2.5 text-sm font-semibold hover:bg-sc-ox-tint transition-colors"
+            className="border border-sc-accent text-sc-accent rounded-md px-4 py-2.5 text-sm font-semibold hover:bg-sc-accent-tint transition-colors"
           >
             Download CV
           </a>

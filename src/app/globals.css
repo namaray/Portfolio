@@ -1,8 +1,8 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-background: #faf7f2;
-  --color-foreground: #22201d;
+  --color-background: #f5f7f9;
+  --color-foreground: #16202b;
   --color-accent: #00d2ff;
   --color-accent-secondary: #5cc0fe;
 
@@ -41,15 +41,16 @@
 
 /* Scholar theme (home page). Fonts come from next/font variables set in layout.tsx */
 @theme inline {
-  --color-sc-bg: #faf7f2;
+  /* Cool gray paper, near-black ink, deep teal accent */
+  --color-sc-bg: #f5f7f9;
   --color-sc-card: #ffffff;
-  --color-sc-ink: #22201d;
-  --color-sc-soft: #6a645c;
-  --color-sc-line: #e7e1d6;
-  --color-sc-chip: #eee9e0;
-  --color-sc-ox: #7a1f2b;
-  --color-sc-ox-dark: #5e1621;
-  --color-sc-ox-tint: #f6e9ea;
+  --color-sc-ink: #16202b;
+  --color-sc-soft: #566273;
+  --color-sc-line: #dfe4ea;
+  --color-sc-chip: #e9eef3;
+  --color-sc-accent: #0b5f66;
+  --color-sc-accent-dark: #084a50;
+  --color-sc-accent-tint: #e2f1f2;
 
   --font-sans: var(--font-inter), 'Inter', system-ui, sans-serif;
   --font-garamond: var(--font-eb-garamond), 'EB Garamond', Georgia, serif;

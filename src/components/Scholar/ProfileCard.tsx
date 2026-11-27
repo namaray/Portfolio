@@ -5,7 +5,7 @@ import { profile } from '@/appData/academic'
 export default function ProfileCard() {
   return (
     <aside className="lg:sticky lg:top-6 self-start bg-sc-card border border-sc-line rounded-xl overflow-hidden">
-      <div className="h-2 bg-sc-ox" />
+      <div className="h-2 bg-sc-accent" />
       <div className="p-5 lg:p-6">
         <div className="flex lg:block items-center gap-4">
           <Image
@@ -34,11 +34,11 @@ export default function ProfileCard() {
         <a
           href={profile.cv}
           download
-          className="mt-5 block text-center bg-sc-ox hover:bg-sc-ox-dark text-white rounded-md py-2.5 text-sm font-semibold transition-colors"
+          className="mt-5 block text-center bg-sc-accent hover:bg-sc-accent-dark text-white rounded-md py-2.5 text-sm font-semibold transition-colors"
         >
           Download CV
         </a>
-        <div className="mt-3.5 flex justify-center gap-4 text-sm text-sc-ox">
+        <div className="mt-3.5 flex justify-center gap-4 text-sm text-sc-accent">
           <a href={`mailto:${profile.email}`} className="hover:underline underline-offset-4">Email</a>
           <a href={profile.github} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">GitHub</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">LinkedIn</a>
