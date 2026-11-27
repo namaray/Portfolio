@@ -28,7 +28,7 @@ export const news = [
   { when: 'Nov 2026', text: 'Graduated with a B.Sc. in Computer Science and Engineering from United International University, CGPA 3.93/4.00.' },
   { when: 'Oct 2026', text: 'Presented the linguistic uncanny valley study at Encountering the Human(ities): Anxiety, Storytelling, Futurity, North South University.' },
   { when: 'Oct 2026', text: 'Completed my undergraduate thesis, ARGUS: AI-powered smart glasses for the visually impaired.' },
-  { when: 'Fall 2025', text: 'ARGUS placed 1st runner-up at the UIU CSE FYDP project show.' },
+  { when: 'Jul 2026', text: 'Our prescription reader, Oushudh Bondhu, won the "Offline – Best Teams" title at Build With Gemma @ Bangladesh (GenAI for Good track).' },
 ]
 
 export type Paper = {
