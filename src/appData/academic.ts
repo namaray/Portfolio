@@ -11,7 +11,7 @@ export const profile = {
   facts: [
     { label: 'Degree', value: 'B.Sc. CSE, UIU' },
     { label: 'CGPA', value: '3.93 / 4.00' },
-    { label: 'Research', value: '6 papers in progress' },
+    { label: 'Research', value: '7 papers in progress' }, // keep in step with research below
   ],
 }
 
@@ -84,6 +84,16 @@ export const research: Paper[] = [
     area: 'Accessibility · Computer vision',
   },
   {
+    title: 'Where Slum Detectors Fail: An Open-Data Benchmark for Informal-Settlement Mapping in Dhaka',
+    status: 'Manuscript in preparation',
+    venue: 'Working title · abstract submitted',
+    summary: 'Dhaka is missing from recent slum-mapping benchmarks, and a state-of-the-art detector fails there. BanglaSlumNet builds a year-matched, open-data benchmark for Dhaka from ESA EO4SD-Urban slum outlines, Sentinel-2 imagery and Google Open Buildings, and analyses where existing models and cheap weak labels break.',
+    finding: 'Preliminary results with spatial cross-validation: Sentinel-2 alone reaches an AUC of 0.85 and adding Open Buildings 0.95, while region-box weak labels drop to 0.61 on the same test. Dense, low-rise formal areas are the hardest cases.',
+    role: 'Built the benchmark, the data pipeline and the experiments.',
+    area: 'Remote sensing · Computer vision',
+    links: [{ label: 'GitHub', href: 'https://github.com/namaray/BanglaSlumNet' }],
+  },
+  {
     title: 'TIGeR: Text-Image Generative Repair for Multimodal Catalogue Data',
     status: 'Manuscript in preparation',
     supervision: 'Supervisor: Dr. Swakkhar Shatabda, BRAC University · Co-supervisor: Md. Mushfiqul Haque Omi, UIU',
@@ -147,7 +157,6 @@ export const featuredProjects: Project[] = [
 export const moreProjects: Project[] = [
   { title: 'Oushudh Bondhu', kind: 'Hackathon · team of 4', text: 'Reads handwritten prescriptions with Gemma and explains each medicine in plain Bangla. "Offline – Best Teams" at Build With Gemma @ Bangladesh. I wrote the submission and designed the architecture and user flows.', links: [{ label: 'GitHub', href: 'https://github.com/meteorboyF/GemmaTeamProteinPowder' }] },
   { title: 'Eta Ki Scam?', kind: 'Buildathon · solo', text: 'Checks screenshots of suspicious messages in Bangla and English. Flagged 29 of 33 scams in a test on 99 unseen messages.', links: [{ label: 'Live app', href: 'https://eta-ki-scam.vercel.app' }] },
-  { title: 'BanglaSlumNet', kind: 'Research', text: 'Detecting informal settlements in Dhaka from Sentinel-2 imagery with a vision-language backbone and socioeconomic data.', links: [{ label: 'GitHub', href: 'https://github.com/namaray/BanglaSlumNet' }] },
   { title: 'Pocketlink', kind: 'Desktop app', text: 'A COSMIC desktop app that links a phone and computer, with its own Rust service speaking the KDE Connect protocol over Wi-Fi and Bluetooth.', links: [{ label: 'GitHub', href: 'https://github.com/namaray/pocketlink' }] },
   { title: 'ReplayCS', kind: 'EdTech · team of 2', text: 'Students predict what a program does next before the answer is revealed. I led the UX redesign and front-end.', links: [{ label: 'Live site', href: 'https://replaycs.vercel.app' }] },
   { title: 'Maternify', kind: 'Health tech · team', text: 'Symptom tracking with risk flags for expecting and new mothers. I was the main front-end designer.' },
