@@ -164,7 +164,7 @@ export const moreProjects: Project[] = [
 ]
 
 export const timeline = [
-  { when: '2022 – 2026', kind: 'Education', title: 'B.Sc. in Computer Science and Engineering', place: 'United International University, Dhaka', detail: 'CGPA 3.93 / 4.00. 50% tuition waiver four times and 25% twice.' },
+  { when: '2022 – 2026', kind: 'Education', title: 'B.Sc. in Computer Science and Engineering', place: 'United International University, Dhaka', detail: 'CGPA 3.93 / 4.00. Tuition waivers: 100% once, 50% four times and 25% twice.' },
   { when: '2021 – 2024', kind: 'Work', title: 'Freelance Annotator', place: 'TransPerfect DataForce · Remote', detail: 'Annotated audio and video data and interpreted audio files to support the development of AI solutions.' },
   { when: '2021', kind: 'Education', title: 'International Advanced Level (IAL)', place: 'Singapore International School', detail: 'Results: 1A 2B' },
   { when: '2019', kind: 'Education', title: 'IGCSE', place: 'Academia', detail: 'Results: 1A* 1A 3B' },
