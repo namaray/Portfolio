@@ -12,7 +12,7 @@ export const profile = {
   facts: [
     { label: 'Degree', value: 'B.Sc. CSE, UIU' },
     { label: 'CGPA', value: '3.93 / 4.00' },
-    { label: 'Research', value: '6 papers' },
+    { label: 'Research', value: '6 papers in progress' },
   ],
 }
 

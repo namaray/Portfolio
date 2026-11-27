@@ -78,7 +78,7 @@ function StatusTag({ status }: { status: Paper['status'] }) {
 export function Research() {
   return (
     <section id="research" aria-labelledby="research-heading" className="scroll-mt-16">
-      <SectionHeading id="research" title="Research in progress" note={`${research.length} papers · 1 under review`} />
+      <SectionHeading id="research" title="Research in progress" note={`${research.length} papers in progress`} />
       <ol className="border-t border-sc-line">
         {research.map((p, i) => (
           <li key={p.title} className="grid grid-cols-[34px_1fr] gap-1 py-5 border-b border-sc-line">
