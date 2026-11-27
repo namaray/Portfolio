@@ -14,11 +14,14 @@ import {
 
 function SectionHeading({ id, title, note }: { id: string; title: string; note?: string }) {
   return (
-    <div className="flex items-baseline justify-between gap-4 mt-14 mb-5">
-      <h2 id={`${id}-heading`} className="text-[13px] font-semibold tracking-[0.12em] uppercase text-sc-ox">
-        {title}
-      </h2>
-      {note && <span className="text-sm text-sc-soft">{note}</span>}
+    <div className="mt-16 mb-6">
+      <span aria-hidden className="block w-10 h-1 rounded-full bg-sc-ox mb-3" />
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h2 id={`${id}-heading`} className="font-garamond text-[32px] md:text-[38px] leading-tight font-semibold">
+          {title}
+        </h2>
+        {note && <span className="text-sm text-sc-soft">{note}</span>}
+      </div>
     </div>
   )
 }
@@ -149,7 +152,7 @@ export function Projects() {
         ))}
       </ul>
 
-      <h3 className="font-garamond text-[20px] font-semibold mt-9 mb-2">More projects</h3>
+      <h3 className="font-garamond text-[24px] md:text-[26px] font-semibold mt-10 mb-3">More projects</h3>
       <ul className="divide-y divide-sc-line border-y border-sc-line">
         {moreProjects.map((p) => (
           <li key={p.title} className="grid sm:grid-cols-[180px_1fr] gap-1 sm:gap-5 py-3.5">
@@ -192,7 +195,7 @@ export function Experience() {
         ))}
       </ol>
 
-      <h3 className="font-garamond text-[20px] font-semibold mt-9 mb-2">Methods and tools</h3>
+      <h3 className="font-garamond text-[24px] md:text-[26px] font-semibold mt-10 mb-3">Methods and tools</h3>
       <dl className="border-t border-sc-line text-[14.5px]">
         {methods.map((m) => (
           <div key={m.area} className="grid sm:grid-cols-[170px_1fr] gap-1 sm:gap-5 py-2.5 border-b border-sc-line">
