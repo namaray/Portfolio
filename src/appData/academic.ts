@@ -86,7 +86,7 @@ export const research: Paper[] = [
   {
     title: 'Where Slum Detectors Fail: An Open-Data Benchmark for Informal-Settlement Mapping in Dhaka',
     status: 'Manuscript in preparation',
-    venue: 'Working title · abstract submitted',
+    venue: 'Abstract submitted to ISRC · working title',
     summary: 'Dhaka is missing from recent slum-mapping benchmarks, and a state-of-the-art detector fails there. BanglaSlumNet builds a year-matched, open-data benchmark for Dhaka from ESA EO4SD-Urban slum outlines, Sentinel-2 imagery and Google Open Buildings, and analyses where existing models and cheap weak labels break.',
     finding: 'Preliminary results with spatial cross-validation: Sentinel-2 alone reaches an AUC of 0.85 and adding Open Buildings 0.95, while region-box weak labels drop to 0.61 on the same test. Dense, low-rise formal areas are the hardest cases.',
     role: 'Built the benchmark, the data pipeline and the experiments.',
