@@ -1,8 +1,8 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-background: #0a0a0a;
-  --color-foreground: #ffffff;
+  --color-background: #faf7f2;
+  --color-foreground: #22201d;
   --color-accent: #00d2ff;
   --color-accent-secondary: #5cc0fe;
 
@@ -14,7 +14,6 @@
   --color-muted: #2a2a2a;
   --color-muted-foreground: #9a9a9a;
   
-  --font-sans: 'Inter', sans-serif;
   
   --animate-glitch: glitch 0.3s linear infinite;
   --animate-fade-in: fade-in 0.8s ease-out forwards;
@@ -40,7 +39,23 @@
   }
 }
 
-/* Notebook theme (home page). Fonts come from next/font variables set in layout.tsx */
+/* Scholar theme (home page). Fonts come from next/font variables set in layout.tsx */
+@theme inline {
+  --color-sc-bg: #faf7f2;
+  --color-sc-card: #ffffff;
+  --color-sc-ink: #22201d;
+  --color-sc-soft: #6a645c;
+  --color-sc-line: #e7e1d6;
+  --color-sc-chip: #eee9e0;
+  --color-sc-ox: #7a1f2b;
+  --color-sc-ox-dark: #5e1621;
+  --color-sc-ox-tint: #f6e9ea;
+
+  --font-sans: var(--font-inter), 'Inter', system-ui, sans-serif;
+  --font-garamond: var(--font-eb-garamond), 'EB Garamond', Georgia, serif;
+}
+
+/* Notebook theme, kept for the design/notebook branch's components */
 @theme inline {
   --color-desk: #ece6d8;
   --color-paper: #fdfaf1;

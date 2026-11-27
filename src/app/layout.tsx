@@ -2,27 +2,21 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 import Navbar from '@/components/Navbar/Navbar'
-import { Caveat, Fraunces, IBM_Plex_Mono, Inter } from 'next/font/google'
+import { EB_Garamond, Inter } from 'next/font/google'
 
-const inter = Inter({ subsets: ['latin'] })
-
-// Notebook theme fonts, exposed as CSS variables for globals.css
-const caveat = Caveat({ subsets: ['latin'], variable: '--font-caveat' })
-const fraunces = Fraunces({
+// Scholar theme fonts, exposed as CSS variables for globals.css
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const garamond = EB_Garamond({
   subsets: ['latin'],
-  variable: '--font-fraunces',
-  axes: ['opsz', 'SOFT'],
-})
-const plexMono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-plex-mono',
+  weight: ['500', '600'],
+  style: ['normal', 'italic'],
+  variable: '--font-eb-garamond',
 })
 
-const title = 'Namare Shakib Angkon | CSE Portfolio'
+const title = 'Namare Shakib Angkon | HCI and AI researcher'
 
 const description =
-  'Computer Science and Engineering graduate from United International University, working in HCI and building accessible technology, from AI-powered embedded hardware to web apps.'
+  'HCI and AI researcher with a B.Sc. in CSE from United International University. Research in accessibility, computer vision, multimodal learning and code transformers, and open study guides for 13 courses.'
 
 const url = process.env.NEXT_PUBLIC_SITE_URL
 
@@ -55,8 +49,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${caveat.variable} ${fraunces.variable} ${plexMono.variable}`}>
-      <body className={`${inter.className} bg-background text-foreground`}>
+    <html lang="en" className={`${inter.variable} ${garamond.variable}`}>
+      <body className="font-sans bg-background text-foreground">
         <header>
           <Navbar />
         </header>
