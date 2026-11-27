@@ -16,7 +16,7 @@ const garamond = EB_Garamond({
 const title = 'Namare Shakib Angkon | HCI and AI researcher'
 
 const description =
-  'HCI and AI researcher with a B.Sc. in CSE from United International University. Research in accessibility, computer vision, multimodal learning and code transformers, and open study guides for 13 courses.'
+  'HCI and AI researcher with a B.Sc. in CSE from United International University, working on accessibility, computer vision, multimodal learning and code transformers.'
 
 const url = process.env.NEXT_PUBLIC_SITE_URL
 

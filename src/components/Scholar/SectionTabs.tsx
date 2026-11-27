@@ -4,11 +4,11 @@ import { useEffect, useState } from 'react'
 
 export const sections = [
   { id: 'overview', label: 'Overview' },
-  { id: 'research', label: 'Research' },
-  { id: 'teaching', label: 'Teaching' },
   { id: 'projects', label: 'Projects' },
+  { id: 'research', label: 'Research' },
   { id: 'experience', label: 'Experience' },
   { id: 'awards', label: 'Awards' },
+  { id: 'news', label: 'News' },
   { id: 'contact', label: 'Contact' },
 ]
 

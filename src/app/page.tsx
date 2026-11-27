@@ -1,6 +1,6 @@
 import ProfileCard from '@/components/Scholar/ProfileCard'
 import SectionTabs from '@/components/Scholar/SectionTabs'
-import { Awards, Contact, Experience, Overview, Projects, Research, Teaching } from '@/components/Scholar/Sections'
+import { Awards, Contact, Experience, News, Overview, Projects, Research } from '@/components/Scholar/Sections'
 import { profile } from '@/appData/academic'
 
 export default function Home() {
@@ -11,11 +11,11 @@ export default function Home() {
         <main>
           <SectionTabs />
           <Overview />
-          <Research />
-          <Teaching />
           <Projects />
+          <Research />
           <Experience />
           <Awards />
+          <News />
           <Contact />
           <footer className="mt-14 pt-6 border-t border-sc-line text-xs text-sc-soft">
             © {new Date().getFullYear()} {profile.name}

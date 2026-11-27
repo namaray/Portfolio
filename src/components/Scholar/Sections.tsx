@@ -8,8 +8,6 @@ import {
   news,
   profile,
   research,
-  studyGuides,
-  studyGuidesHub,
   timeline,
   type Paper,
 } from '@/appData/academic'
@@ -60,15 +58,6 @@ export function Overview() {
         ))}
       </ul>
 
-      <SectionHeading id="news" title="News" />
-      <ul className="divide-y divide-sc-line border-y border-sc-line">
-        {news.map((n) => (
-          <li key={n.text} className="grid sm:grid-cols-[96px_1fr] gap-1 sm:gap-4 py-3 text-[15px]">
-            <time className="text-sc-ox font-semibold text-sm sm:text-[15px]">{n.when}</time>
-            <span>{n.text}</span>
-          </li>
-        ))}
-      </ul>
     </section>
   )
 }
@@ -89,7 +78,7 @@ function StatusTag({ status }: { status: Paper['status'] }) {
 export function Research() {
   return (
     <section id="research" aria-labelledby="research-heading" className="scroll-mt-16">
-      <SectionHeading id="research" title="Research" note={`${research.length} papers · 1 under review`} />
+      <SectionHeading id="research" title="Research in progress" note={`${research.length} papers · 1 under review`} />
       <ol className="border-t border-sc-line">
         {research.map((p, i) => (
           <li key={p.title} className="grid grid-cols-[34px_1fr] gap-1 py-5 border-b border-sc-line">
@@ -119,46 +108,6 @@ export function Research() {
           </li>
         ))}
       </ol>
-    </section>
-  )
-}
-
-export function Teaching() {
-  return (
-    <section id="teaching" aria-labelledby="teaching-heading" className="scroll-mt-16">
-      <SectionHeading id="teaching" title="Teaching materials" note={`${studyGuides.length} open study guides`} />
-      <p className="text-[15px] text-sc-soft max-w-[46rem] mb-5">
-        I write open study guides for courses I have studied, across computer science, mathematics and physics, pairing
-        explanations with worked examples. Several include interactive demos. All of them are linked from{' '}
-        <ExternalLink href={studyGuidesHub}>one study notes page</ExternalLink>.
-      </p>
-      <ul className="grid sm:grid-cols-2 gap-3">
-        {studyGuides.map((g) => (
-          <li key={g.code}>
-            <a
-              href={g.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group block h-full bg-sc-card border border-sc-line rounded-lg px-4 py-3.5 hover:border-sc-ox transition-colors"
-            >
-              <span className="text-xs font-semibold tracking-wide text-sc-ox">{g.code}</span>
-              <span className="block font-garamond text-[18px] font-semibold leading-snug group-hover:text-sc-ox">
-                {g.title}
-              </span>
-              <span className="block text-[13.5px] text-sc-soft mt-0.5">{g.topics}</span>
-            </a>
-          </li>
-        ))}
-        <li className="bg-sc-ox-tint border border-sc-ox/20 rounded-lg px-4 py-3.5">
-          <span className="text-xs font-semibold tracking-wide text-sc-ox">In progress</span>
-          <span className="block font-garamond text-[18px] font-semibold leading-snug">
-            Interactive statistics simulations
-          </span>
-          <span className="block text-[13.5px] text-sc-soft mt-0.5">
-            Browser-based visuals for teaching basic statistics, such as the mean as a balance point.
-          </span>
-        </li>
-      </ul>
     </section>
   )
 }
@@ -265,6 +214,22 @@ export function Awards() {
           <li key={a.title + a.where} className="py-3 border-b border-sc-line">
             <p className="font-semibold text-[15px]">{a.title}</p>
             <p className="text-[13.5px] text-sc-soft">{a.where}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+export function News() {
+  return (
+    <section id="news" aria-labelledby="news-heading" className="scroll-mt-16">
+      <SectionHeading id="news" title="News" />
+      <ul className="divide-y divide-sc-line border-y border-sc-line">
+        {news.map((n) => (
+          <li key={n.text} className="grid sm:grid-cols-[96px_1fr] gap-1 sm:gap-4 py-3 text-[15px]">
+            <time className="text-sc-ox font-semibold text-sm sm:text-[15px]">{n.when}</time>
+            <span>{n.text}</span>
           </li>
         ))}
       </ul>

@@ -13,7 +13,6 @@ export const profile = {
     { label: 'Degree', value: 'B.Sc. CSE, UIU' },
     { label: 'CGPA', value: '3.93 / 4.00' },
     { label: 'Research', value: '6 papers' },
-    { label: 'Teaching', value: '13 study guides' },
   ],
 }
 
@@ -113,24 +112,6 @@ export const research: Paper[] = [
     role: 'Drafted the paper and ran part of the benchmark experiments.',
     area: 'Computer vision',
   },
-]
-
-export const studyGuidesHub = 'https://namaray.github.io/study-notes/'
-
-export const studyGuides = [
-  { code: 'CSE 2213', title: 'Discrete Mathematics', topics: 'Logic, proofs, sets, functions, counting, graphs and trees', href: 'https://namaray.github.io/CSE-2213-Discrete-Mathematics/' },
-  { code: 'CSE 3421', title: 'Software Engineering', topics: 'Architecture, CPM, design patterns, UI/UX and ethics', href: 'https://namaray.github.io/Software-Engineering-CSE-3421-Study-Guide/' },
-  { code: 'CSE 3811', title: 'Artificial Intelligence', topics: 'Agents, search, minimax, CSPs, Bayes nets and decision trees, with interactive demos', href: 'https://namaray.github.io/CSE-3811-Artificial-Intelligence/' },
-  { code: 'CSE 4783', title: 'Cryptography', topics: 'Classical ciphers, DES, block cipher modes, hashes, signatures and zero-knowledge proofs', href: 'https://namaray.github.io/CSE-4783-Cryptography/' },
-  { code: 'CSE 4883', title: 'Digital Image Processing', topics: 'Sampling, adjacency, morphology, segmentation and CNNs', href: 'https://namaray.github.io/CSE-4883-Digital-Image-Processing/' },
-  { code: 'CSE 4891', title: 'Data Mining', topics: 'Apriori, Bayes, clustering, DBSCAN, k-medoids and perceptrons', href: 'https://namaray.github.io/Data-Mining-CSE-4891-Study-Guide/' },
-  { code: 'CSE 4945', title: 'UI Concepts and Design', topics: 'Gestalt principles, UX research, wireframes and prototypes, with a Figma guide', href: 'https://namaray.github.io/CSE-4945-UI-Concepts-and-Design/' },
-  { code: 'SPL', title: 'Structured Programming (C)', topics: 'Lab problem solutions and a midterm cheatsheet', href: 'https://namaray.github.io/SPL/' },
-  { code: 'MATH 2183', title: 'Matrices and Differential Equations', topics: 'Matrices, rank, eigenvalues, transformations and ODEs', href: 'https://namaray.github.io/Math-2183-study-guide/' },
-  { code: 'MATH 2201', title: 'Coordinate Geometry', topics: 'Coordinate geometry, conic sections and class-test practice', href: 'https://namaray.github.io/MATH-2201-Study-Guide/' },
-  { code: 'MATH 2205', title: 'Probability and Statistics', topics: 'Mid and final term notes', href: 'https://namaray.github.io/MATH-2205-Probability-and-Statistics/' },
-  { code: 'PHY 2105', title: 'Physics', topics: "Motion, damped harmonic motion, Coulomb's law and electric fields", href: 'https://namaray.github.io/PHY-2105-Physics/' },
-  { code: 'IGCSE', title: 'Edexcel IGCSE Physics', topics: 'Notes and past-paper PDFs', href: 'https://namaray.github.io/Edexcel-IGCSE-Physics-Notes/' },
 ]
 
 export type Project = {
