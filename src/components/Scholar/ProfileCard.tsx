@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import { profile } from '@/appData/academic'
 
-// Stays in view on wide screens so the CV button and key facts are always one glance away
+// Stays in view on wide screens so the contact button and key facts are always one glance away
 export default function ProfileCard() {
   return (
     <aside className="lg:sticky lg:top-6 self-start bg-sc-card border border-sc-line rounded-xl overflow-hidden">
@@ -32,14 +32,12 @@ export default function ProfileCard() {
         </dl>
 
         <a
-          href={profile.cv}
-          download
+          href={`mailto:${profile.email}`}
           className="mt-5 block text-center bg-sc-accent hover:bg-sc-accent-dark text-white rounded-md py-2.5 text-sm font-semibold transition-colors"
         >
-          Download CV
+          Email me
         </a>
         <div className="mt-3.5 flex justify-center gap-4 text-sm text-sc-accent">
-          <a href={`mailto:${profile.email}`} className="hover:underline underline-offset-4">Email</a>
           <a href={profile.github} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">GitHub</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">LinkedIn</a>
         </div>

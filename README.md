@@ -20,4 +20,5 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000 npm run dev
 | Path | What |
 | --- | --- |
 | `src/app/page.tsx` | Home page |
-| `src/components/` | Page sections |
+| `src/appData/academic.ts` | All the home page's content, taken from the CV |
+| `src/components/Scholar/` | Profile card, section tabs and page sections |

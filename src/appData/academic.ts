@@ -5,7 +5,6 @@ export const profile = {
   name: 'Namare Shakib Angkon',
   role: 'HCI and AI researcher · Dhaka',
   photo: '/profile.jpg',
-  cv: '/cv/Namare-Shakib-Angkon-CV.pdf',
   email: 'namare.shakib@gmail.com',
   github: 'https://github.com/namaray',
   linkedin: 'https://www.linkedin.com/in/namare-shakib/',

@@ -255,13 +255,6 @@ export function Contact() {
           >
             {profile.email}
           </a>
-          <a
-            href={profile.cv}
-            download
-            className="border border-sc-accent text-sc-accent rounded-md px-4 py-2.5 text-sm font-semibold hover:bg-sc-accent-tint transition-colors"
-          >
-            Download CV
-          </a>
         </div>
         <p className="text-sm text-sc-soft mt-5">
           Dhaka, Bangladesh · <ExternalLink href={profile.linkedin}>LinkedIn</ExternalLink> ·{' '}
