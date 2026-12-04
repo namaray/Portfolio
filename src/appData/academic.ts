@@ -12,7 +12,6 @@ export const profile = {
     'I build assistive technology for blind and low-vision people, and research computer vision, multimodal learning and code transformers.',
   facts: [
     { label: 'Degree', value: 'B.Sc. CSE, UIU', detail: 'CGPA 3.93 / 4.00' },
-    { label: 'Research', value: '7 papers in progress' }, // keep in step with research below
   ] as { label: string; value: string; detail?: string }[],
 }
 

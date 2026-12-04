@@ -38,6 +38,8 @@ function ExternalLink({ href, children }: { href: string; children: React.ReactN
   )
 }
 
+const underReview = research.filter((p) => p.status === 'Under review').length
+
 export function Overview() {
   return (
     <section id="overview" aria-labelledby="overview-heading" className="scroll-mt-16">
@@ -49,8 +51,8 @@ export function Overview() {
       <p className="text-sc-soft mt-4 max-w-[46rem]">
         I am a Computer Science and Engineering graduate working across human-computer interaction and AI. I build
         assistive systems for blind and low-vision people and test them through focus groups and usability studies, and I
-        research multimodal learning, computer vision and code transformers. I am seeking a lecturer position, to bring
-        this research into teaching.
+        research multimodal learning, computer vision and code transformers, with {research.length} papers in progress,{' '}
+        {underReview} of them under review. I am seeking a lecturer position, to bring this research into teaching.
       </p>
 
     </section>
