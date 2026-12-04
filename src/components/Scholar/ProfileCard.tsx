@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { profile } from '@/appData/academic'
+import { profile, research } from '@/appData/academic'
 
 // Stays in view on wide screens so the contact button and key facts are always one glance away
 export default function ProfileCard() {
@@ -25,7 +25,7 @@ export default function ProfileCard() {
         <p className="mt-4 text-[14.5px] leading-relaxed">{profile.about}</p>
 
         <dl className="mt-5 border-t border-sc-line text-sm">
-          {profile.facts.map((f) => (
+          {[...profile.facts, { label: 'Research', value: `${research.length} papers in progress` }].map((f: { label: string; value: string; detail?: string }) => (
             <div key={f.label} className="flex justify-between gap-4 py-2 border-b border-sc-line">
               <dt className="text-sc-soft">{f.label}</dt>
               <dd className="text-right">
