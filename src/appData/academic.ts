@@ -33,7 +33,7 @@ export const news = [
 
 export type Paper = {
   title: string
-  status: 'Under review' | 'Prepared for IEEE Access' | 'Manuscript in preparation'
+  status: 'Under review' | 'Manuscript in preparation'
   venue?: string
   supervision?: string
   summary: string
@@ -45,17 +45,9 @@ export type Paper = {
 
 export const research: Paper[] = [
   {
-    title: 'The Linguistic Uncanny Valley: AI Editing and the Erasure of Voice in Bangladeshi L2 Writers',
-    status: 'Under review',
-    venue: 'Submitted to Panini: NSU Studies in Language and Literature · presented at North South University, Oct 2026',
-    summary: 'Do second-language writers feel uncanny-valley unease when they read AI-edited versions of their own writing, and does it peak at edits that stay close to their wording?',
-    finding: 'Twenty-four Bangladeshi university students rated three AI-edited versions of their own essay and email. Unease rose steadily with lost self-recognition rather than forming a valley, and about half preferred a more polished version.',
-    role: 'Co-wrote the paper and built the web platform that ran the study.',
-    area: 'Human-AI interaction',
-  },
-  {
     title: 'Does Structure Matter? An Empirical Study of Data Flow Graphs in Transformers for Decompiled Android Bytecode',
-    status: 'Prepared for IEEE Access',
+    status: 'Under review',
+    venue: 'IEEE Access',
     supervision: 'Supervisor: Dr. Md. Shohrab Hossain, Professor, CSE, UIU',
     summary: 'Whether data flow graphs help code transformers find vulnerabilities in decompiled Android apps, where decompilation replaces names with machine-generated tokens. Introduces a graph extraction pipeline and a corpus of 199,960 functions.',
     finding: 'Text-only encoding matched or beat graph-aware attention for CodeBERT, GraphCodeBERT and UniXcoder, and the remaining errors trace to identifiers lost in decompilation.',
@@ -63,10 +55,19 @@ export const research: Paper[] = [
     area: 'Code transformers · Security',
   },
   {
+    title: 'ARGUS: AI-Powered Smart Glasses for the Visually Impaired',
+    status: 'Manuscript in preparation',
+    venue: 'Undergraduate thesis',
+    supervision: 'Supervisor: Dr. Novia Nurain, Associate Professor, CSE, BUET',
+    summary: 'Wearable glasses that help visually impaired people navigate, with all processing on the device: stereo depth, object detection and segmentation find obstacles and the walkable path, while Whisper and a quantized LLM handle spoken commands.',
+    role: 'Led the initial planning, and built the perception pipeline and voice interface.',
+    area: 'Accessibility · Computer vision',
+  },
+  {
     title: 'The Portable Smart Braille Printer: An Affordable, Multi-Modal, Open-Hardware Approach to On-Demand Tactile Information Access',
     status: 'Manuscript in preparation',
     venue: 'Target venue: ACM Designing Interactive Systems (DIS) 2027',
-    supervision: 'Supervisor: Dr. Novia Nurain, BUET · Co-supervisor: Sidratul Tanzila Tasmi, UIU',
+    supervision: 'Supervisor: Dr. Novia Nurain, Associate Professor, CSE, BUET · Co-supervisor: Sidratul Tanzila Tasmi, Lecturer, CSE, UIU',
     summary: 'A low-cost, portable, battery-powered printer that reads printed text through OCR and embosses it as Braille onto A4 paper, using a Raspberry Pi and stepper-driven embossing hardware.',
     role: 'Built the hardware and software, moderated two focus group discussions with visually impaired participants, and did the usability study and thematic analysis.',
     area: 'HCI · Accessibility',
@@ -76,13 +77,23 @@ export const research: Paper[] = [
     ],
   },
   {
-    title: 'ARGUS: AI-Powered Smart Glasses for the Visually Impaired',
+    title: 'TIGeR: Text-Image Generative Repair for Multimodal Catalogue Data',
     status: 'Manuscript in preparation',
-    venue: 'Undergraduate thesis',
-    supervision: 'Supervisor: Dr. Novia Nurain, BUET',
-    summary: 'Wearable glasses that help visually impaired people navigate, with all processing on the device: stereo depth, object detection and segmentation find obstacles and the walkable path, while Whisper and a quantized LLM handle spoken commands.',
-    role: 'Led the initial planning, and built the perception pipeline and voice interface.',
-    area: 'Accessibility · Computer vision',
+    supervision: 'Supervisor: Dr. Swakkhar Shatabda, Professor, CSE, BRAC University · Co-supervisor: Md. Mushfiqul Haque Omi, Lecturer, CSE, UIU',
+    summary: 'A data-cleaning system that finds and repairs mismatches between product photos and text in e-commerce catalogues. Five stages diagnose which modality is faulty, repair it, verify each repair and send uncertain cases to human review.',
+    finding: 'On the Amazon Berkeley Objects corpus, the first stage filters out 65–73% of records at a detection F1 of 0.69–0.80, and the system transfers to 15 product categories without retraining.',
+    role: 'Started the project, built the first prototype and the five-stage pipeline, and moved evaluation to real-world data.',
+    area: 'Multimodal learning',
+    links: [{ label: 'GitHub', href: 'https://github.com/namaray/TIGeR-Text-Image-Generative-Repair' }],
+  },
+  {
+    title: 'Robust Industrial Anomaly Detection Under Adverse Imaging Conditions',
+    status: 'Manuscript in preparation',
+    supervision: 'Supervisor: Dr. Md. Suzauddola, Assistant Professor, CSE, UIU',
+    summary: 'A benchmark of two ways to keep defect detectors (PatchCore, PaDiM) reliable under low light, blur, noise or haze: restoring images at test time, or training on corrupted images.',
+    finding: 'Across 9,384 controlled runs on MVTec-AD and VisA, training on corrupted images raised AUROC by 10–12 points, while test-time restoration made detection worse in every condition.',
+    role: 'Drafted the paper and ran part of the benchmark experiments.',
+    area: 'Computer vision',
   },
   {
     title: 'Where Slum Detectors Fail: An Open-Data Benchmark for Informal-Settlement Mapping in Dhaka',
@@ -95,23 +106,13 @@ export const research: Paper[] = [
     links: [{ label: 'GitHub', href: 'https://github.com/namaray/BanglaSlumNet' }],
   },
   {
-    title: 'TIGeR: Text-Image Generative Repair for Multimodal Catalogue Data',
-    status: 'Manuscript in preparation',
-    supervision: 'Supervisor: Dr. Swakkhar Shatabda, BRAC University · Co-supervisor: Md. Mushfiqul Haque Omi, UIU',
-    summary: 'A data-cleaning system that finds and repairs mismatches between product photos and text in e-commerce catalogues. Five stages diagnose which modality is faulty, repair it, verify each repair and send uncertain cases to human review.',
-    finding: 'On the Amazon Berkeley Objects corpus, the first stage filters out 65–73% of records at a detection F1 of 0.69–0.80, and the system transfers to 15 product categories without retraining.',
-    role: 'Started the project, built the first prototype and the five-stage pipeline, and moved evaluation to real-world data.',
-    area: 'Multimodal learning',
-    links: [{ label: 'GitHub', href: 'https://github.com/namaray/TIGeR-Text-Image-Generative-Repair' }],
-  },
-  {
-    title: 'Robust Industrial Anomaly Detection Under Adverse Imaging Conditions',
-    status: 'Manuscript in preparation',
-    supervision: 'Supervisor: Dr. Md. Suzauddola, UIU',
-    summary: 'A benchmark of two ways to keep defect detectors (PatchCore, PaDiM) reliable under low light, blur, noise or haze: restoring images at test time, or training on corrupted images.',
-    finding: 'Across 9,384 controlled runs on MVTec-AD and VisA, training on corrupted images raised AUROC by 10–12 points, while test-time restoration made detection worse in every condition.',
-    role: 'Drafted the paper and ran part of the benchmark experiments.',
-    area: 'Computer vision',
+    title: 'The Linguistic Uncanny Valley: AI Editing and the Erasure of Voice in Bangladeshi L2 Writers',
+    status: 'Under review',
+    venue: 'Submitted to Panini: NSU Studies in Language and Literature · presented at North South University, Oct 2026',
+    summary: 'Do second-language writers feel uncanny-valley unease when they read AI-edited versions of their own writing, and does it peak at edits that stay close to their wording?',
+    finding: 'Twenty-four Bangladeshi university students rated three AI-edited versions of their own essay and email. Unease rose steadily with lost self-recognition rather than forming a valley, and about half preferred a more polished version.',
+    role: 'Co-wrote the paper and built the web platform that ran the study.',
+    area: 'Human-AI interaction',
   },
 ]
 
